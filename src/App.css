@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: white;
+}
+@media (min-width: 1400px) {
+  .container,
+  .container-lg,
+  .container-md,
+  .container-sm,
+  .container-xl,
+  .container-xxl {
+    max-width: 1170px;
+  }
+}
+@media only screen and (max-width: 575px) {
+  .bannerForm {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .bannerForm input,
+  .bannerForm button {
+    width: 100% !important;
+    height: auto;
+  }
+
+  .book-visit h4 {
+    font-size: 14px;
+    text-align: center;
+  }
+}
+
+.nav-item .nav-link:hover {
+  color: #004282;
+}
+.nav-item .nav-link {
+  color: #004282;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: monospace;
+}
+
+.bannerForm button {
+  width: 100%;
+  padding: 10px 0px;
+  border: none;
+  color: white;
+}
+.book-visit {
+  background-color: #306598;
+}
+.book-visit h4 {
+  font-size: 35px;
+  color: #fff;
+  margin-bottom: 30px;
+}
+.bannerForm input {
+  width: 300px;
+  height: 7vh;
+  border-radius: 0;
+}
+.bannerForm button {
+  width: 300px;
+  height: 7vh;
+  text-align: center;
+  border-radius: 0;
+}
+.city-slide {
+  background-color: #f3f3f3;
+}
+
+.overview1 i {
+  color: #306598;
+  font-weight: bold;
+}
+.plot {
+  padding: 30px;
+}
+.plot h2 {
+  color: #306598;
+}
+
+.plot .row {
+  padding: 0px 50px;
+}
+.stamp-image {
+  max-width: 4rem;
+  height: 10vh !important;
+}
+.stamp-image1 {
+  max-width: 250px !important;
+}
+#bookOnline .btn-success {
+  width: 100% !important;
+}
+.accordion-button::after {
+  display: none !important;
+}
+
+.accordion-button .icon-toggle::before {
+  content: "+";
+  font-size: 2rem;
+  /* margin-right: 10px; */
+}
+.accordion-button:not(.collapsed) .icon-toggle::before {
+  content: "−";
+}
+
+/* .accordion-button {
+  border: 1px solid white !important;
+  border-bottom: 2px solid #ccc !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+} */
